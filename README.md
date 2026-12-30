@@ -1,5 +1,5 @@
 # Lisa Klosowski  
-## Executive Operations Leader
+## Executive Assistant | Executive Operations Leader
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 🏗️ Strategic Partner & Transformation Support
 - CEO Support: Trusted thought partner who protects executive focus.
-- Cross-Functional Alignment: Manages deliverable accountability and keeps teams focused on priorities that move us forward.
+- Cross-Functional Alignment: Drives deliverable accountability and keeps teams focused on shared priorities.
 - Global Governance: Builds clear, practical policies that support scale.
 - Real Estate & RTO: Managed a 20‑office global portfolio, including RTO planning and change support.
 
@@ -45,7 +45,7 @@
 ## 🧰 The Toolkit
 - ⚙️ Ops: Monday.com, Asana, Notion, Salesforce, Workday.
 - 💬 Collaboration: Gmail, Outlook, Slack, Zoom, Teams.
-- 🤖 AI & Automation: Actively learning AI tools to develop agents, dashboards, and reporting that deepen strategic analysis and enhance communication.
+- 🤖 AI & Automation: Actively learning and applying AI tools to build repeatable workflows for executive reporting, goal-versus-output analysis, and document data extraction.
 
 ---
 
